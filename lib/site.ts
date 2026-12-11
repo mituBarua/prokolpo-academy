@@ -1,4 +1,4 @@
-export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || "https://prokolpo-academy.vercel.app").replace(/\/$/, "");
+export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || "https://academy.prokolpo-designs.com").replace(/\/$/, "");
 
 export const PHONE_DISPLAY = "01741876037";
 export const PHONE_INTL = "8801741876037";
